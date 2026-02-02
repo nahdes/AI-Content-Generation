@@ -159,3 +159,5 @@ Here is a log of the key commands and prompts I attempted, including variations 
 Submitted by: Nahom  
 Date: February 2, 2026
 GIT HUB
+https://github.com/nahdes/AI-Content-Generation
+
